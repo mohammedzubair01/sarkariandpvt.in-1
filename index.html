@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarkari & Pvt.in - Government & Private Job Portal</title>
+    <meta name="description" content="Latest Government & Private Job Alerts, Exam Results, News, and Updates">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1 id="site-title">Sarkari & Pvt.in</h1>
+                    <p id="site-subtitle">Government & Private Jobs Portal</p>
+                </div>
+                <nav class="nav">
+                    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-list" id="nav-list">
+                        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                        <li><a href="#latest-jobs" class="nav-link" data-section="jobs">Latest Jobs</a></li>
+                        <li><a href="#news" class="nav-link" data-section="news">News</a></li>
+                        <li><a href="#results" class="nav-link" data-section="results">Results</a></li>
+                        <li><a href="#admit-cards" class="nav-link" data-section="admit-cards">Admit Cards</a></li>
+                        <li><a href="#notifications" class="nav-link" data-section="notifications">Notifications</a></li>
+                        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+                    </ul>
+                    <button class="btn btn--primary admin-login-btn">Admin Login</button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breaking News Ticker -->
+    <div class="breaking-news">
+        <div class="container">
+            <div class="news-ticker">
+                <span class="news-label">🚨 Breaking News:</span>
+                <div class="news-content">
+                    <span id="breaking-news-text">ISRO Scientist Recruitment | UPSC Prelims Date Out | SSC CGL Result Declared | Railway Group D Notification Soon</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="container">
+                <!-- Hero Section -->
+                <div class="hero">
+                    <div class="hero-content">
+                        <h2>Latest Government & Private Job Updates</h2>
+                        <p>Stay updated with the latest job notifications, exam results, and career opportunities across India.</p>
+                        <div class="hero-stats">
+                            <div class="stat">
+                                <h3>1500+</h3>
+                                <p>Active Government Jobs</p>
+                            </div>
+                            <div class="stat">
+                                <h3>800+</h3>
+                                <p>Private Sector Jobs</p>
+                            </div>
+                            <div class="stat">
+                                <h3>50+</h3>
+                                <p>Daily Updates</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Featured Categories -->
+                <div class="featured-categories">
+                    <h2>Job Categories</h2>
+                    <div class="category-grid">
+                        <div class="category-card" style="--category-color: #003366;">
+                            <div class="category-icon">🏛️</div>
+                            <h3>Government Jobs</h3>
+                            <p>Latest Central & State Government Job Openings</p>
+                            <span class="category-count">1500+ Active</span>
+                        </div>
+                        <div class="category-card" style="--category-color: #FF6600;">
+                            <div class="category-icon">🏢</div>
+                            <h3>Private Jobs</h3>
+                            <p>Top Private Company Recruitment Notifications</p>
+                            <span class="category-count">800+ Active</span>
+                        </div>
+                        <div class="category-card" style="--category-color: #28a745;">
+                            <div class="category-icon">📊</div>
+                            <h3>Results</h3>
+                            <p>Exam Results & Merit Lists</p>
+                            <span class="category-count">Latest Updates</span>
+                        </div>
+                        <div class="category-card" style="--category-color: #17a2b8;">
+                            <div class="category-icon">🎫</div>
+                            <h3>Admit Cards</h3>
+                            <p>Download Hall Tickets & Admit Cards</p>
+                            <span class="category-count">Download Now</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Latest Posts -->
+                <div class="latest-posts">
+                    <h2>Latest Job Updates</h2>
+                    <div class="posts-grid" id="posts-list">
+                        <!-- Posts will be loaded here dynamically -->
+                    </div>
+                </div>
+
+                <!-- News Carousel -->
+                <div class="news-carousel-section">
+                    <h2>Latest News</h2>
+                    <div class="news-carousel" id="news-carousel">
+                        <!-- News items will be loaded here dynamically -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Jobs Section -->
+        <section id="jobs" class="section">
+            <div class="container">
+                <h2>Latest Job Notifications</h2>
+                <div class="filters">
+                    <select id="category-filter" class="filter-select">
+                        <option value="">All Categories</option>
+                        <option value="Government Jobs">Government Jobs</option>
+                        <option value="Private Jobs">Private Jobs</option>
+                        <option value="Results">Results</option>
+                        <option value="Admit Cards">Admit Cards</option>
+                        <option value="Notifications">Notifications</option>
+                    </select>
+                    <input type="text" id="search-input" class="search-input" placeholder="Search jobs...">
+                </div>
+                <div class="posts-grid" id="jobs-list">
+                    <!-- Jobs will be loaded here dynamically -->
+                </div>
+            </div>
+        </section>
+
+        <!-- News Section -->
+        <section id="news" class="section">
+            <div class="container">
+                <h2>Latest News & Updates</h2>
+                <div class="news-grid" id="news-list">
+                    <!-- News will be loaded here dynamically -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Other sections placeholder -->
+        <section id="results" class="section">
+            <div class="container">
+                <h2>Exam Results</h2>
+                <p>Latest exam results and merit lists will be updated here.</p>
+            </div>
+        </section>
+
+        <section id="admit-cards" class="section">
+            <div class="container">
+                <h2>Admit Cards</h2>
+                <p>Download hall tickets and admit cards from here.</p>
+            </div>
+        </section>
+
+        <section id="notifications" class="section">
+            <div class="container">
+                <h2>Important Notifications</h2>
+                <p>Important announcements and notifications.</p>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <h2>About Sarkari & Pvt.in</h2>
+                <p>Sarkari & Pvt.in is your trusted source for the latest government and private job notifications, exam results, and career opportunities across India.</p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2>Contact Information</h2>
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <h3>Get in Touch</h3>
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <strong>Email:</strong>
+                                <span id="contact-email">info@sarkaripvt.in</span>
+                            </div>
+                            <div class="contact-item">
+                                <strong>Phone:</strong>
+                                <span id="contact-phone">+91-9876543210</span>
+                            </div>
+                            <div class="contact-item">
+                                <strong>Address:</strong>
+                                <span id="contact-address">123 Government Plaza, New Delhi - 110001, India</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <h3>Follow Us</h3>
+                        <div class="social-links">
+                            <a href="#" id="social-facebook" class="social-link">
+                                <span class="social-icon">📘</span>
+                                Facebook
+                            </a>
+                            <a href="#" id="social-twitter" class="social-link">
+                                <span class="social-icon">🐦</span>
+                                Twitter
+                            </a>
+                            <a href="#" id="social-instagram" class="social-link">
+                                <span class="social-icon">📷</span>
+                                Instagram
+                            </a>
+                            <a href="#" id="social-telegram" class="social-link">
+                                <span class="social-icon">✈️</span>
+                                Telegram
+                            </a>
+                            <a href="#" id="social-youtube" class="social-link">
+                                <span class="social-icon">📺</span>
+                                YouTube
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <!-- Support Us Section -->
+            <div class="support-section">
+                <h3>Support Us</h3>
+                <p>Help us maintain this free service for job seekers across India</p>
+                <div class="donation-info">
+                    <div class="upi-info">
+                        <p><strong>UPI ID:</strong></p>
+                        <a href="#" id="upi-link" class="upi-link">yourupi@okhdfcbank</a>
+                        <p class="upi-note">Click to pay via Google Pay</p>
+                    </div>
+                    <div class="qr-code">
+                        <img id="qr-image" src="" alt="UPI QR Code" style="display: none;">
+                        <p id="qr-placeholder">QR Code will appear here after upload</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h4>Sarkari & Pvt.in</h4>
+                    <p>Your trusted source for government and private job notifications.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#jobs">Latest Jobs</a></li>
+                        <li><a href="#news">News</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Sarkari & Pvt.in. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Admin Login Modal -->
+    <div id="admin-modal" class="modal">
+        <div class="modal-content">
+            <span id="close-admin-modal" class="close">&times;</span>
+            <h2>Admin Login</h2>
+            <form id="admin-login-form">
+                <div class="form-group">
+                    <label for="admin-username">Username:</label>
+                    <input type="text" id="admin-username" name="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="admin-password">Password:</label>
+                    <input type="password" id="admin-password" name="password" required>
+                </div>
+                <button type="submit" class="btn btn--primary">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Admin Dashboard -->
+    <div id="admin-dashboard" class="admin-panel">
+        <div class="admin-header">
+            <h2>Admin Dashboard</h2>
+            <div class="admin-actions">
+                <span id="admin-user-info">Welcome, Admin</span>
+                <button id="logout-btn" class="btn btn--secondary">Logout</button>
+            </div>
+        </div>
+
+        <div class="admin-tabs">
+            <button class="tab-btn active" data-tab="dashboard">Dashboard</button>
+            <button class="tab-btn" data-tab="posts">Posts</button>
+            <button class="tab-btn" data-tab="news">News</button>
+            <button class="tab-btn" data-tab="settings">Website Settings</button>
+            <button class="tab-btn" data-tab="contact">Contact Info</button>
+            <button class="tab-btn" data-tab="donations">Donations</button>
+        </div>
+
+        <div class="admin-content">
+            <!-- Dashboard Tab -->
+            <div id="dashboard-tab" class="tab-content active">
+                <h3>Dashboard Overview</h3>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h4 id="posts-count">0</h4>
+                        <p>Total Posts</p>
+                    </div>
+                    <div class="stat-card">
+                        <h4 id="news-count">0</h4>
+                        <p>News Articles</p>
+                    </div>
+                    <div class="stat-card">
+                        <h4>Today</h4>
+                        <p>Last Updated</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Posts Tab -->
+            <div id="posts-tab" class="tab-content">
+                <div class="tab-header">
+                    <h3>Manage Posts</h3>
+                    <button id="new-post-btn" class="btn btn--primary">New Post</button>
+                </div>
+                <div class="posts-table">
+                    <table id="admin-posts-table">
+                        <thead>
+                            <tr>
+                                <th>Title</th>
+                                <th>Category</th>
+                                <th>Date</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- News Tab -->
+            <div id="news-tab" class="tab-content">
+                <div class="tab-header">
+                    <h3>Manage News</h3>
+                    <button id="new-news-btn" class="btn btn--primary">New News</button>
+                </div>
+                <div class="news-table">
+                    <table id="admin-news-table">
+                        <thead>
+                            <tr>
+                                <th>Headline</th>
+                                <th>Date</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Settings Tab -->
+            <div id="settings-tab" class="tab-content">
+                <h3>Website Settings</h3>
+                <form id="settings-form">
+                    <div class="form-group">
+                        <label for="site-title-input">Site Title:</label>
+                        <input type="text" id="site-title-input" name="title" value="Sarkari & Pvt.in">
+                    </div>
+                    <div class="form-group">
+                        <label for="site-subtitle-input">Site Subtitle:</label>
+                        <input type="text" id="site-subtitle-input" name="subtitle" value="Government & Private Jobs Portal">
+                    </div>
+                    <div class="form-group">
+                        <label for="breaking-news-input">Breaking News:</label>
+                        <textarea id="breaking-news-input" name="breakingNews" rows="3"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary">Save Settings</button>
+                </form>
+            </div>
+
+            <!-- Contact Tab -->
+            <div id="contact-tab" class="tab-content">
+                <h3>Contact Information</h3>
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="contact-email-input">Email:</label>
+                        <input type="email" id="contact-email-input" name="email">
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-phone-input">Phone:</label>
+                        <input type="text" id="contact-phone-input" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-address-input">Address:</label>
+                        <textarea id="contact-address-input" name="address" rows="3"></textarea>
+                    </div>
+                    <h4>Social Media Links</h4>
+                    <div class="form-group">
+                        <label for="facebook-input">Facebook:</label>
+                        <input type="url" id="facebook-input" name="facebook">
+                    </div>
+                    <div class="form-group">
+                        <label for="twitter-input">Twitter:</label>
+                        <input type="url" id="twitter-input" name="twitter">
+                    </div>
+                    <div class="form-group">
+                        <label for="instagram-input">Instagram:</label>
+                        <input type="url" id="instagram-input" name="instagram">
+                    </div>
+                    <div class="form-group">
+                        <label for="telegram-input">Telegram:</label>
+                        <input type="url" id="telegram-input" name="telegram">
+                    </div>
+                    <div class="form-group">
+                        <label for="youtube-input">YouTube:</label>
+                        <input type="url" id="youtube-input" name="youtube">
+                    </div>
+                    <button type="submit" class="btn btn--primary">Save Contact Info</button>
+                </form>
+            </div>
+
+            <!-- Donations Tab -->
+            <div id="donations-tab" class="tab-content">
+                <h3>Donation Settings</h3>
+                <form id="donation-form">
+                    <div class="form-group">
+                        <label for="upi-id-input">UPI ID:</label>
+                        <input type="text" id="upi-id-input" name="upiId" placeholder="yourupi@okhdfcbank">
+                    </div>
+                    <div class="form-group">
+                        <label for="qr-upload">QR Code Image:</label>
+                        <input type="file" id="qr-upload" name="qrImage" accept="image/*">
+                        <small>Upload PNG/JPG (Max 2MB)</small>
+                    </div>
+                    <button type="submit" class="btn btn--primary">Save Donation Settings</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Post Editor Modal -->
+    <div id="post-editor-modal" class="modal">
+        <div class="modal-content large">
+            <span id="close-post-editor" class="close">&times;</span>
+            <h2 id="post-editor-title">Create New Post</h2>
+            <form id="post-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="post-title">Title:</label>
+                        <input type="text" id="post-title" name="title" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="post-category">Category:</label>
+                        <select id="post-category" name="category" required>
+                            <option value="">Select Category</option>
+                            <option value="Government Jobs">Government Jobs</option>
+                            <option value="Private Jobs">Private Jobs</option>
+                            <option value="Results">Results</option>
+                            <option value="Admit Cards">Admit Cards</option>
+                            <option value="Notifications">Notifications</option>
+                            <option value="General">General</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="post-tags">Tags (comma separated):</label>
+                    <input type="text" id="post-tags" name="tags" placeholder="ISRO, Jobs, Government">
+                </div>
+                <div class="form-group">
+                    <label for="post-content">Content:</label>
+                    <div class="editor-toolbar">
+                        <button type="button" class="editor-btn" data-action="bold"><strong>B</strong></button>
+                        <button type="button" class="editor-btn" data-action="italic"><em>I</em></button>
+                        <button type="button" class="editor-btn" data-action="link">🔗</button>
+                        <button type="button" class="editor-btn" id="image-upload-btn">📷</button>
+                        <input type="file" id="content-image-upload" accept="image/*" style="display: none;">
+                    </div>
+                    <textarea id="post-content" name="content" rows="10" required placeholder="Write your post content here..."></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="button" id="preview-post-btn" class="btn btn--secondary">Preview</button>
+                    <button type="button" id="save-draft-btn" class="btn btn--secondary">Save Draft</button>
+                    <button type="submit" class="btn btn--primary">Publish Post</button>
+                    <button type="button" id="cancel-post-btn" class="btn btn--tertiary">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- News Editor Modal -->
+    <div id="news-editor-modal" class="modal">
+        <div class="modal-content large">
+            <span id="close-news-editor" class="close">&times;</span>
+            <h2 id="news-editor-title">Create New News</h2>
+            <form id="news-form">
+                <div class="form-group">
+                    <label for="news-headline">Headline:</label>
+                    <input type="text" id="news-headline" name="headline" required>
+                </div>
+                <div class="form-group">
+                    <label for="news-summary">Summary:</label>
+                    <textarea id="news-summary" name="summary" rows="2" required placeholder="Brief summary of the news..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="news-content">Full Content:</label>
+                    <div class="editor-toolbar">
+                        <button type="button" class="editor-btn" data-action="bold"><strong>B</strong></button>
+                        <button type="button" class="editor-btn" data-action="italic"><em>I</em></button>
+                        <button type="button" class="editor-btn" data-action="link">🔗</button>
+                        <button type="button" class="editor-btn" id="news-image-upload-btn">📷</button>
+                        <input type="file" id="news-image-upload" accept="image/*" style="display: none;">
+                    </div>
+                    <textarea id="news-content" name="content" rows="8" required placeholder="Write the full news article here..."></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="button" id="preview-news-btn" class="btn btn--secondary">Preview</button>
+                    <button type="submit" class="btn btn--primary">Publish News</button>
+                    <button type="button" id="cancel-news-btn" class="btn btn--tertiary">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Link Insert Modal -->
+    <div id="link-modal" class="modal">
+        <div class="modal-content small">
+            <span id="close-link-modal" class="close">&times;</span>
+            <h3>Insert Link</h3>
+            <form id="link-form">
+                <div class="form-group">
+                    <label for="link-text">Link Text:</label>
+                    <input type="text" id="link-text" name="linkText" required>
+                </div>
+                <div class="form-group">
+                    <label for="link-url">URL:</label>
+                    <input type="url" id="link-url" name="linkUrl" required placeholder="https://example.com">
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="btn btn--primary">Insert Link</button>
+                    <button type="button" id="cancel-link-btn" class="btn btn--tertiary">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Preview Modal -->
+    <div id="preview-modal" class="modal">
+        <div class="modal-content large">
+            <span id="close-preview-modal" class="close">&times;</span>
+            <h2>Preview</h2>
+            <div id="preview-content">
+                <!-- Preview content will be shown here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
